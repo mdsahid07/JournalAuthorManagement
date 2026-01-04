@@ -1,0 +1,14 @@
+C:\Users\mdsah\source\repos\Journals\bin\Debug\net8.0\Journals.exe
+C:\Users\mdsah\source\repos\Journals\bin\Debug\net8.0\Journals.deps.json
+C:\Users\mdsah\source\repos\Journals\bin\Debug\net8.0\Journals.runtimeconfig.json
+C:\Users\mdsah\source\repos\Journals\bin\Debug\net8.0\Journals.dll
+C:\Users\mdsah\source\repos\Journals\bin\Debug\net8.0\Journals.pdb
+C:\Users\mdsah\source\repos\Journals\obj\Debug\net8.0\Journals.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mdsah\source\repos\Journals\obj\Debug\net8.0\Journals.AssemblyInfoInputs.cache
+C:\Users\mdsah\source\repos\Journals\obj\Debug\net8.0\Journals.AssemblyInfo.cs
+C:\Users\mdsah\source\repos\Journals\obj\Debug\net8.0\Journals.csproj.CoreCompileInputs.cache
+C:\Users\mdsah\source\repos\Journals\obj\Debug\net8.0\Journals.dll
+C:\Users\mdsah\source\repos\Journals\obj\Debug\net8.0\refint\Journals.dll
+C:\Users\mdsah\source\repos\Journals\obj\Debug\net8.0\Journals.pdb
+C:\Users\mdsah\source\repos\Journals\obj\Debug\net8.0\Journals.genruntimeconfig.cache
+C:\Users\mdsah\source\repos\Journals\obj\Debug\net8.0\ref\Journals.dll

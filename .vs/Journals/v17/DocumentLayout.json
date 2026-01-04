@@ -1,0 +1,160 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mdsah\\source\\repos\\Journals\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{82611F9A-E2F6-4A40-8505-48C832E05CCE}|Journals.csproj|c:\\users\\mdsah\\source\\repos\\journals\\services\\journalschedulerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82611F9A-E2F6-4A40-8505-48C832E05CCE}|Journals.csproj|solutionrelative:services\\journalschedulerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82611F9A-E2F6-4A40-8505-48C832E05CCE}|Journals.csproj|c:\\users\\mdsah\\source\\repos\\journals\\utils\\rotationhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82611F9A-E2F6-4A40-8505-48C832E05CCE}|Journals.csproj|solutionrelative:utils\\rotationhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82611F9A-E2F6-4A40-8505-48C832E05CCE}|Journals.csproj|c:\\users\\mdsah\\source\\repos\\journals\\journals.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{82611F9A-E2F6-4A40-8505-48C832E05CCE}|Journals.csproj|solutionrelative:journals.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82611F9A-E2F6-4A40-8505-48C832E05CCE}|Journals.csproj|c:\\users\\mdsah\\source\\repos\\journals\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82611F9A-E2F6-4A40-8505-48C832E05CCE}|Journals.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82611F9A-E2F6-4A40-8505-48C832E05CCE}|Journals.csproj|c:\\users\\mdsah\\source\\repos\\journals\\models\\journalassignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82611F9A-E2F6-4A40-8505-48C832E05CCE}|Journals.csproj|solutionrelative:models\\journalassignment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82611F9A-E2F6-4A40-8505-48C832E05CCE}|Journals.csproj|c:\\users\\mdsah\\source\\repos\\journals\\utils\\validationhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82611F9A-E2F6-4A40-8505-48C832E05CCE}|Journals.csproj|solutionrelative:utils\\validationhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82611F9A-E2F6-4A40-8505-48C832E05CCE}|Journals.csproj|c:\\users\\mdsah\\source\\repos\\journals\\config\\manualauthorconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82611F9A-E2F6-4A40-8505-48C832E05CCE}|Journals.csproj|solutionrelative:config\\manualauthorconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82611F9A-E2F6-4A40-8505-48C832E05CCE}|Journals.csproj|c:\\users\\mdsah\\source\\repos\\journals\\services\\positionrotationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82611F9A-E2F6-4A40-8505-48C832E05CCE}|Journals.csproj|solutionrelative:services\\positionrotationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RotationHelper.cs",
+              "DocumentMoniker": "C:\\Users\\mdsah\\source\\repos\\Journals\\Utils\\RotationHelper.cs",
+              "RelativeDocumentMoniker": "Utils\\RotationHelper.cs",
+              "ToolTip": "C:\\Users\\mdsah\\source\\repos\\Journals\\Utils\\RotationHelper.cs",
+              "RelativeToolTip": "Utils\\RotationHelper.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T21:38:42.376Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PositionRotationService.cs",
+              "DocumentMoniker": "C:\\Users\\mdsah\\source\\repos\\Journals\\Services\\PositionRotationService.cs",
+              "RelativeDocumentMoniker": "Services\\PositionRotationService.cs",
+              "ToolTip": "C:\\Users\\mdsah\\source\\repos\\Journals\\Services\\PositionRotationService.cs",
+              "RelativeToolTip": "Services\\PositionRotationService.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAA8AAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T21:37:31.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Journals",
+              "DocumentMoniker": "C:\\Users\\mdsah\\source\\repos\\Journals\\Journals.csproj",
+              "RelativeDocumentMoniker": "Journals.csproj",
+              "ToolTip": "C:\\Users\\mdsah\\source\\repos\\Journals\\Journals.csproj",
+              "RelativeToolTip": "Journals.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-02T21:36:51.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "JournalAssignment.cs",
+              "DocumentMoniker": "C:\\Users\\mdsah\\source\\repos\\Journals\\Models\\JournalAssignment.cs",
+              "RelativeDocumentMoniker": "Models\\JournalAssignment.cs",
+              "ToolTip": "C:\\Users\\mdsah\\source\\repos\\Journals\\Models\\JournalAssignment.cs",
+              "RelativeToolTip": "Models\\JournalAssignment.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T21:36:29.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\mdsah\\source\\repos\\Journals\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\mdsah\\source\\repos\\Journals\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T21:34:04.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "JournalSchedulerService.cs",
+              "DocumentMoniker": "C:\\Users\\mdsah\\source\\repos\\Journals\\Services\\JournalSchedulerService.cs",
+              "RelativeDocumentMoniker": "Services\\JournalSchedulerService.cs",
+              "ToolTip": "C:\\Users\\mdsah\\source\\repos\\Journals\\Services\\JournalSchedulerService.cs",
+              "RelativeToolTip": "Services\\JournalSchedulerService.cs",
+              "ViewState": "AQIAAD0AAAAAAAAAAAAcwE0AAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T22:05:49.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ManualAuthorConfig.cs",
+              "DocumentMoniker": "C:\\Users\\mdsah\\source\\repos\\Journals\\Config\\ManualAuthorConfig.cs",
+              "RelativeDocumentMoniker": "Config\\ManualAuthorConfig.cs",
+              "ToolTip": "C:\\Users\\mdsah\\source\\repos\\Journals\\Config\\ManualAuthorConfig.cs",
+              "RelativeToolTip": "Config\\ManualAuthorConfig.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T22:04:32.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ValidationHelper.cs",
+              "DocumentMoniker": "C:\\Users\\mdsah\\source\\repos\\Journals\\Utils\\ValidationHelper.cs",
+              "RelativeDocumentMoniker": "Utils\\ValidationHelper.cs",
+              "ToolTip": "C:\\Users\\mdsah\\source\\repos\\Journals\\Utils\\ValidationHelper.cs",
+              "RelativeToolTip": "Utils\\ValidationHelper.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAoAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-02T22:05:04.308Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
